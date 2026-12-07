@@ -12,4 +12,4 @@ A claim is only as strong as the note behind it. The clinician's note should rec
 
 ## Keep a simple weekly routine
 
-Billing works best as a routine, not as a rescue. Once a week, send new claims promptly, check the status of older ones, and follow up on any request for more information. Keep a short list of unpaid claims by age, and work the oldest ones first while they are still within the payer's time limit. Share the commonest mistakes with the whole team, so the same problem does not happen again. For clear, practical help with mental health billing, see [Candid Billing mental health billing](https://candidbilling.com/).
+Billing works best as a routine, not as a rescue. Once a week, send new claims promptly, check the status of older ones, and follow up on any request for more information. Keep a short list of unpaid claims by age, and work the oldest ones first while they are still within the payer's time limit. Share the commonest mistakes with the whole team, so the same problem does not happen again. Therapists who want clear, practical help with claims submission can see [Candid Billing claims submission for therapists](https://candidbilling.com/).
